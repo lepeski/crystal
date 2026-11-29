@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crystalmath-pack.json"
-hash = "4ead5c44a06b3bd29966fe20c39b162b6b23d7fd3ba01d0d03adb8361783db2a"
+hash = "d93c601c41121ee5a98b650ec083116a3f5455ec1ce5909cbc5397d1aabacdf6"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
@@ -88,7 +88,7 @@ metafile = true
 
 [[files]]
 file = "mods/critters-0.1.0.jar"
-hash = "7ca42d93f1e4d2dd0d1552987ee2b5f2aa3cd22123e1a22ffae4ba35dc0d39df"
+hash = "1469dbe487ccf59881de0edf4fe4bb0133dcf6e6715788a7c8299403f7e00973"
 
 [[files]]
 file = "mods/cull-fewer-leaves-1.1.2+26.1-fabric.jar.pw.toml"
@@ -148,7 +148,7 @@ hash = "da87dc9090a1c22a08d9189257b2493d9284893f2cf3538056f4c5bc147522bc"
 
 [[files]]
 file = "mods/hempmod-4.2.0.jar"
-hash = "bb1f6ecd8b9add8902061133a857e88c600751494c88cba0156418b684d4df9d"
+hash = "25abb06e799a9ccc4a776ef4522803dff01d031ea69f12ac82e2ff4efc22f5d9"
 
 [[files]]
 file = "mods/lithium-fabric-0.24.7+mc26.1.2.jar.pw.toml"
