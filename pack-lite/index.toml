@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crystalmath-pack.json"
-hash = "7d35a7e190115d6112fbb31d69edf36e1f51da2673cec30cf024171ae5e70bcf"
+hash = "8bd8b34b779a90df518cde4a2a62a14b24e453fade6d3808085e113e87129e26"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
@@ -88,7 +88,7 @@ metafile = true
 
 [[files]]
 file = "mods/critters-0.1.0.jar"
-hash = "6283932dbb6424c9aa9a8c3b85a8d7cb594809bc291f09d05789239c021c227d"
+hash = "cb2b44e58fad0e751330b5100c51c8831d655bf20353c419174e9087bd2f4590"
 
 [[files]]
 file = "mods/cull-fewer-leaves-1.1.2+26.1-fabric.jar.pw.toml"
