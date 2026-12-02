@@ -1,12 +1,12 @@
 name = "CrystalMath Lite"
 author = "CrystalMath"
-version = "1.0.140"
+version = "1.0.141"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fc80fe68a467566d7ffea102339b3451f5a767c0b89f87278fddf5fa63761e0f"
+hash = "7a55de9354b8c4202a32a64505ba20cf406650f006de0ed702c56427dec55b20"
 
 [versions]
 minecraft = "26.1.2"
