@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crystalmath-pack.json"
-hash = "40986a9f8857c0627be6d6cedf79b3d4fa9cbdb09eff998cf8614119ec164927"
+hash = "36c9b728af0c263b23e7c207211bcd0e82789ec2320ff1e7f27d1084e3e840a8"
 
 [[files]]
 file = "config/fmradio/shader-originals/ComplementaryReimagined_r5.9.3.zip.pw.toml"
@@ -46,7 +46,7 @@ hash = "5329c19ea79fbeacce6c355eeb884dcdb1c5baed632c2f8e9e92d6a4ae233cba"
 
 [[files]]
 file = "mods/critters-0.1.0.jar"
-hash = "07ee95ad3198d795b14ade630b281e3cac89ad59145f4654ef034eb6c3e9d9d1"
+hash = "b16a14479697da637982d1737f60456693b7ebeb55a45a29dc581f30684e0c2f"
 
 [[files]]
 file = "mods/enderdj-1.0.0.jar"
